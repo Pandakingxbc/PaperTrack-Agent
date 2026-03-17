@@ -22,6 +22,18 @@
 
 ---
 
+## Demo
+
+<p align="center">
+  <a href="https://youtu.be/0EbIbifsxkk">
+    <img src="https://img.youtube.com/vi/0EbIbifsxkk/maxresdefault.jpg" alt="PaperTrack-Agent Demo" width="800">
+  </a>
+  <br>
+  <em>▶️ Click the image above to watch the demo video</em>
+</p>
+
+---
+
 ## Overview
 
 **PaperTrack-Agent** is an AI-powered research assistant that leverages a multi-agent architecture to automate the entire research paper analysis workflow. From discovering the latest papers on arXiv to generating research ideas and experiment plans, this system provides comprehensive support for researchers.
