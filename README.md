@@ -103,7 +103,7 @@ A beautiful Streamlit-based UI with:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yangzhi/PaperTrack-Agent.git
+git clone https://github.com/Pandakingxbc/PaperTrack-Agent.git
 cd PaperTrack-Agent
 ```
 
@@ -359,7 +359,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-**Yang Zhi** - [@yangzhi](https://github.com/yangzhi)
+**Yang Zhi** - [@Pandakingxbc](https://github.com/Pandakingxbc)
 
 ---
 
