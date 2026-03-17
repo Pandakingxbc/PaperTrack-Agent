@@ -1,0 +1,105 @@
+# PaperTrack-Agent Configuration
+
+# LLM Models
+models:
+  text_analysis:
+    provider: deepseek
+    model: deepseek-chat  # DeepSeek V3
+    temperature: 0.1
+    max_tokens: 8192
+
+  vision_analysis:
+    provider: qwen
+    model: qwen3-vl-flash  # Qwen3-VL-Flash
+    temperature: 0.1
+
+# arXiv Settings
+arxiv:
+  max_results_per_field: 20
+  sort_by: submittedDate  # submittedDate, lastUpdatedDate, relevance
+  time_ranges:
+    last_7_days: 7
+    last_month: 30
+    last_3_months: 90
+
+# Agent Settings
+agents:
+  # Phase 1: Paper Discovery (Week 1)
+  field_tracker:
+    enabled: true
+    expand_query: true  # Use LLM to expand search query
+
+  paper_retrieval:
+    enabled: true
+    download_pdf: true
+    extract_metadata: true
+
+  # Phase 2: Deep Analysis (Week 2)
+  paper_reader:
+    enabled: true
+    extract_figures: true
+    max_figures_per_paper: 10
+
+  code_extractor:
+    enabled: true
+    extract_equations: true
+    find_github: true
+
+  # Phase 3: Comparative Analysis (Week 3)
+  comparative_analysis:
+    enabled: true
+    max_papers_to_compare: 15
+
+  trend_analyzer:
+    enabled: true
+    generate_visualizations: true
+
+  citation_network:
+    enabled: true
+    use_semantic_scholar: true
+
+  # Phase 4: Research Innovation (Week 4)
+  research_gap_finder:
+    enabled: true
+    generate_ideas: true
+    max_ideas: 8
+
+  # Phase 5: Writing Assistance (Week 5)
+  writing_advisor:
+    enabled: true
+    generate_outline: true
+    generate_related_work: true
+
+  experiment_planner:
+    enabled: true
+    suggest_baselines: true
+    generate_config: true
+
+# Database Settings
+database:
+  type: sqlite
+  path: papers.db
+
+  vector_db:
+    type: chromadb
+    path: ./chroma_db
+    collection_name: papers
+
+# Output Directories
+output:
+  papers: ./papers
+  reports: ./reports
+  paper_analysis: ./paper_analysis
+  code_extracts: ./code_extracts
+  comparative_analysis: ./comparative_analysis
+  trend_analysis: ./trend_analysis
+  citation_network: ./citation_network
+  research_gaps: ./research_gaps
+  writing_outputs: ./writing_outputs
+  experiment_plans: ./experiment_plans
+
+# Logging
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: logs/papertrack.log
